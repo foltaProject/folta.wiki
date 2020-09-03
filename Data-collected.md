@@ -10,24 +10,21 @@ For each new data resource added to awakateko, please add an entry below that in
 
 ***
 
-# UniMorph resources
+## UniMorph resources
 
-***
 
-# Parallel multilingual corpora
 
-## JW300 Corpus
+## Parallel multilingual corpora
+
+### JW300 Corpus
 The article introducing the corpus:
 
 Agić, Ž., & Vulić, I. (2019). JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages. Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, 3204–3210. https://www.aclweb.org/anthology/P19-1310
 
 A description of the corpus can be found here(http://opus.nlpl.eu/JW300.php).
 
+## Monolingual data, including IGT and other resources from language documentation projects - initial focus on Tibeto-Burman and Mayan languages
 
 ***
 
-# Collections of IGT (or other resources from language documentation projects)
-
-***
-
-# Typological/linguistic resources
+## Typological/linguistic resources
