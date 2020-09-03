@@ -13,6 +13,10 @@ For each new data resource added to awakateko, please add an entry below that in
 
 # Parallel multilingual corpora
 
+## JW300 Corpus
+Agić, Ž., & Vulić, I. (2019). JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages. Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, 3204–3210. https://www.aclweb.org/anthology/P19-1310
+
+
 ***
 
 # Collections of IGT (or other resources from language documentation projects)
