@@ -1,3 +1,6 @@
+|[Home](https://github.com/foltaProject/folta/wiki/Home)|[Data](https://github.com/foltaProject/folta/wiki/Data-collected)|[Readings](https://github.com/foltaProject/folta/wiki/Readings)|
+| --- | --- | --- |
+
 For each new data resource added to awakateko, please add an entry below that includes:
 * Name of corpus/resource
 * Language or languages
