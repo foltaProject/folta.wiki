@@ -1,3 +1,6 @@
+|[Home](https://github.com/foltaProject/folta/wiki/Home)|[Data](https://github.com/foltaProject/folta/wiki/Data-collected)|[Readings](https://github.com/foltaProject/folta/wiki/Readings)|
+| --- | --- | --- |
+
 Use this space for collecting papers related to the project. As you find papers, please add them to this list, and we will decide what we want to read and discuss together.
 
 ### Readings
