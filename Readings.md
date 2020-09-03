@@ -8,5 +8,6 @@ Use this space for collecting papers related to the project. As you find papers,
 
 
 ### References
+| PaperRef | Title and link | Notes: why interesting? |
 | PaperRef | Title and link | Notes: |
 | Agić & Vulić, 2019 | [JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages](https://www.aclweb.org/anthology/P19-1310.pdf) | paper introducing the JW300 corpus|
