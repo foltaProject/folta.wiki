@@ -10,6 +10,7 @@ Use this space for collecting papers related to the project. As you find papers,
 | Kelly et al. 2019 | [Sigmorphon 2019 Task 2 system description paper: Morphological analysis in context for many languages, with supervision from only a few](https://www.aclweb.org/anthology/W19-4211.pdf) | System description submission for our system for Sigmorphon Shared Task 2 2019 |
 | Sylak-Glassman, 2016 | [The Composition and Use of the Universal Morphological Feature Schema (UniMorph Schema)](https://pdfs.semanticscholar.org/9d84/8d5c278b8765767814a7e4b3021abd64704d.pdf) | REFERENCE: The Unimorph Schema and Description |
 | Mikolov, 2013a | [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/pdf/1301.3781.pdf) | Introduction of Word2Vec, a pair of early (and still relevant) word embedding algorithms |
+| Mikolov, 2013b | [Exploiting Similarities among Languages for Machine Translation](https://arxiv.org/pdf/1309.4168.pdf) | Introduction of translation matrices, allowing for crosslingual transfer from one language to another |
 
 
 ### References
