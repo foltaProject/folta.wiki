@@ -7,7 +7,7 @@ Use this space for collecting papers related to the project. As you find papers,
 | PaperRef | Title and link | Notes: why interesting? |
 |----------|----------------|-------------------------|
 | Ruder et al. 2019 | [A Survey of Cross-Lingual Word Embedding Models](https://www.jair.org/index.php/jair/article/view/11640/26511) | excellent survey of methods for learning cross-lingual WEs|
-
+| Kelly et al. 2019 | [Sigmorphon 2019 Task 2 system description paper: Morphological analysis in context for many languages, with supervision from only a few](https://www.aclweb.org/anthology/W19-4211.pdf) | System description submission for our system for Sigmorphon Shared Task 2 2019 |
 
 
 ### References
