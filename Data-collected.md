@@ -38,14 +38,13 @@ Agić, Ž., & Vulić, I. (2019). JW300: A Wide-Coverage Parallel Corpus for Low-
 
 ### XML Bible Corpus
 
+Description:
+
+"This an effort to create a parallel corpus containing as many languages as possible that could be used for a number of NLP tasks. Using the Book, Chapter and Verse indices the corpus is aligned (almost) at a sentence level."
+
 Languages: 
 
-| iso |
-| --- |
-| [eng]("English") |
-
-
-I need to write a script to generate this really quickly for all of the corpora available. -jk
+There are 108 languages (including duplicates) in the
 
 Quantity:
 
