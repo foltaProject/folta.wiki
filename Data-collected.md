@@ -24,7 +24,7 @@ This corpus is available on Awakateko through the opus api on the FOLTA virtual 
 
 **Languages:**
 
-There are 380 languages in the corpus. There is a matrix available [here](http://opus.nlpl.eu/JW300.php) that shows the intersection of all of the languages, as well as allows for the viewing of sample texts and sentence alignments.
+There are 380 languages in the corpus. There is a matrix available [here](http://opus.nlpl.eu/JW300.php "JW300") that shows the intersection of all of the languages, as well as allows for the viewing of sample texts and sentence alignments.
 
 **Quantity:**
 
@@ -35,7 +35,7 @@ total number of sentence fragments: 105.11M
 
 **Source:**
 
-A description of the corpus can be found here(http://opus.nlpl.eu/JW300.php).
+A description of the corpus can be found [here](http://opus.nlpl.eu/JW300.php "JW300").
 
 **Paper & Link:**
 
