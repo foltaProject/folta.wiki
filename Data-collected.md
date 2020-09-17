@@ -40,49 +40,52 @@ Agić, Ž., & Vulić, I. (2019). JW300: A Wide-Coverage Parallel Corpus for Low-
 
 ### XML Bible Corpus
 
-Description:
+**Description:**
 
 "This an effort to create a parallel corpus containing as many languages as possible that could be used for a number of NLP tasks. Using the Book, Chapter and Verse indices the corpus is aligned (almost) at a sentence level." 
 
 This corpus can be accessed on Awakateko, in the form of .xml files in the /corpora/xml_bible-corpus-v.1.13.1 directory.
 
-Languages: 
+**Languages:** 
 
 There are 108 bibles in 102 languages in this corpus, including 20 languages of a non-latin script, 39 languages with less than 1 million speakers and 67 Non-Indo-European languages. 45 of the bibles are only partial texts, not containing the entire bible. The list of languages can be [found here](http://christos-c.com/bible/ "Multilingual Bible Project"). 
 
-Quantity:
+**Quantity:**
 
 Again, I still need to calculate this. -jk
 
-Source:
+**Source:**
 
 This corpus is courtesy of Christos Christodoulopoulos and Mark Steedman @ christos-c.com/bible(http://christos-c.com/bible/).
 
-Paper & Link:
+**Paper & Link:**
 
 Christodouloupoulos, C., & Steedman, M. (2015). A massively parallel corpus: The Bible in 100 languages. Language Resources and Evaluation, 49(2), 375–395. https://doi.org/10.1007/s10579-014-9287-y(https://doi.org/10.1007/s10579-014-9287-y)
 
 ### TXT Bible Corpus
 
-Description: 
+**Description:** 
 
 This corpus was provided to us by Dr. Taraka Kasicheyanula, to help fill language gaps in the XML corpus. 
 
 This corpus can be accessed on Awakateko, in the form of .txt files in the /corpora/txt_bible-corpus directory.
 
-Languages: 
+**Languages:** 
 
 I need to write a script to generate this really quickly for all of the corpora available. -jk
 
-Quantity:
+**Quantity:**
 
 Again, I still need to calculate this. -jk
 
-Source:
+**Source:**
 
-This corpus is courtesy of Christos Christodoulopoulos and Mark Steedman @ christos-c.com/bible(http://christos-c.com/bible/).
+Unknown
 
-Paper & Link:
+**Paper & Link:**
+
+Unknown
+
 ## Monolingual data, including IGT and other resources from language documentation projects - initial focus on Tibeto-Burman and Mayan languages
 
 ***
