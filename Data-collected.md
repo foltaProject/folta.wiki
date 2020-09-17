@@ -18,17 +18,20 @@ For each new data resource added to awakateko, please add an entry below that in
 
 **Description:**
 
-A multilingual corpus of teachings of the Jehovah's Witnesses, available using an open-source api, in the form of bi-texts between pairs of languages. 
+A multilingual corpus of teachings of the Jehovah's Witnesses, available using an open-source api, in the form of bi-texts between pairs of languages. Since there are different amounts of text in each language, the api creates a custom txt document for each query, based on the two languages requested, and the texts the languages share in common.
 
 This corpus is available on Awakateko through the opus api on the FOLTA virtual environment.
 
 **Languages:**
 
-I need to write a script to generate this really quickly for all of the corpora available. -jk
+There are 380 languages in the corpus. There is a matrix available [here](http://opus.nlpl.eu/JW300.php) that shows the intersection of all of the languages, as well as allows for the viewing of sample texts and sentence alignments.
 
 **Quantity:**
 
-Again, I still need to calculate this. -jk
+380 languages, 46,219 bitexts
+total number of files: 1,285,939
+total number of tokens: 1.95G
+total number of sentence fragments: 105.11M
 
 **Source:**
 
