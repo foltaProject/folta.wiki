@@ -34,6 +34,19 @@ Agić, Ž., & Vulić, I. (2019). JW300: A Wide-Coverage Parallel Corpus for Low-
 
 ### XML Bible Corpus
 
+Languages: 
+
+I need to write a script to generate this really quickly for all of the corpora available. -jk
+
+Quantity:
+
+Again, I still need to calculate this. -jk
+
+Source:
+
+This corpus is courtesy of Christos Christodoulopoulos and Mark Steedman @ christos-c.com/bible(http://christos-c.com/bible/) A description of the corpus can be found here(http://opus.nlpl.eu/JW300.php).
+
+Paper & Link:
 
 ## Monolingual data, including IGT and other resources from language documentation projects - initial focus on Tibeto-Burman and Mayan languages
 
