@@ -42,7 +42,7 @@ Languages:
 
 | iso |
 | --- |
-| eng("English") |
+| [eng]("English") |
 
 
 I need to write a script to generate this really quickly for all of the corpora available. -jk
