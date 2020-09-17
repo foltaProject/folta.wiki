@@ -18,7 +18,7 @@ For each new data resource added to awakateko, please add an entry below that in
 
 Description:
 
-A multilingual corpus of teachings of the Jehovah's Witnesses, available using an open-source api, in the form of bi-texts between pairs of languages.
+A multilingual corpus of teachings of the Jehovah's Witnesses, available using an open-source api, in the form of bi-texts between pairs of languages. This corpus is available on Awakateko through the opus api on the FOLTA virtual environment.
 
 Languages: 
 
@@ -40,11 +40,11 @@ Agić, Ž., & Vulić, I. (2019). JW300: A Wide-Coverage Parallel Corpus for Low-
 
 Description:
 
-"This an effort to create a parallel corpus containing as many languages as possible that could be used for a number of NLP tasks. Using the Book, Chapter and Verse indices the corpus is aligned (almost) at a sentence level."
+"This an effort to create a parallel corpus containing as many languages as possible that could be used for a number of NLP tasks. Using the Book, Chapter and Verse indices the corpus is aligned (almost) at a sentence level." This corpus can be accessed on Awakateko, in the form of .xml files in the /corpora/xml_bible-corpus-v.1.13.1 directory.
 
 Languages: 
 
-There are 108 languages (including duplicates) in the
+There are 108 bibles in 102 languages in this corpus, including 20 languages of a non-latin script, 39 languages with less than 1 million speakers and 67 Non-Indo-European languages. 45 of the bibles are only partial texts, not containing the entire bible. The list of languages can be [found here](http://christos-c.com/bible/ "Multilingual Bible Project"). 
 
 Quantity:
 
@@ -62,7 +62,7 @@ Christodouloupoulos, C., & Steedman, M. (2015). A massively parallel corpus: The
 
 Description: 
 
-This corpus was provided to us by Dr. Taraka Kasicheyanula, to help fill langauge gaps in the XML corpus.
+This corpus was provided to us by Dr. Taraka Kasicheyanula, to help fill language gaps in the XML corpus. This corpus can be accessed on Awakateko, in the form of .txt files in the /corpora/txt_bible-corpus directory.
 
 Languages: 
 
