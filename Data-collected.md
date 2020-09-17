@@ -18,7 +18,9 @@ For each new data resource added to awakateko, please add an entry below that in
 
 Description:
 
-A multilingual corpus of teachings of the Jehovah's Witnesses, available using an open-source api, in the form of bi-texts between pairs of languages. This corpus is available on Awakateko through the opus api on the FOLTA virtual environment.
+A multilingual corpus of teachings of the Jehovah's Witnesses, available using an open-source api, in the form of bi-texts between pairs of languages. 
+
+This corpus is available on Awakateko through the opus api on the FOLTA virtual environment.
 
 Languages: 
 
@@ -40,7 +42,9 @@ Agić, Ž., & Vulić, I. (2019). JW300: A Wide-Coverage Parallel Corpus for Low-
 
 Description:
 
-"This an effort to create a parallel corpus containing as many languages as possible that could be used for a number of NLP tasks. Using the Book, Chapter and Verse indices the corpus is aligned (almost) at a sentence level." This corpus can be accessed on Awakateko, in the form of .xml files in the /corpora/xml_bible-corpus-v.1.13.1 directory.
+"This an effort to create a parallel corpus containing as many languages as possible that could be used for a number of NLP tasks. Using the Book, Chapter and Verse indices the corpus is aligned (almost) at a sentence level." 
+
+This corpus can be accessed on Awakateko, in the form of .xml files in the /corpora/xml_bible-corpus-v.1.13.1 directory.
 
 Languages: 
 
@@ -62,7 +66,9 @@ Christodouloupoulos, C., & Steedman, M. (2015). A massively parallel corpus: The
 
 Description: 
 
-This corpus was provided to us by Dr. Taraka Kasicheyanula, to help fill language gaps in the XML corpus. This corpus can be accessed on Awakateko, in the form of .txt files in the /corpora/txt_bible-corpus directory.
+This corpus was provided to us by Dr. Taraka Kasicheyanula, to help fill language gaps in the XML corpus. 
+
+This corpus can be accessed on Awakateko, in the form of .txt files in the /corpora/txt_bible-corpus directory.
 
 Languages: 
 
