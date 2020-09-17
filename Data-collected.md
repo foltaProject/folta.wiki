@@ -16,6 +16,14 @@ For each new data resource added to awakateko, please add an entry below that in
 
 ### JW300 Corpus
 
+Languages: 
+
+I need to write a script to generate this really quickly for all of the corpora available. -jk
+
+Quantity:
+
+Again, I still need to calculate this. -jk
+
 Source:
 
 A description of the corpus can be found here(http://opus.nlpl.eu/JW300.php).
@@ -23,6 +31,9 @@ A description of the corpus can be found here(http://opus.nlpl.eu/JW300.php).
 Paper & Link:
 
 Agić, Ž., & Vulić, I. (2019). JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages. Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, 3204–3210. https://www.aclweb.org/anthology/P19-1310
+
+### XML Bible Corpus
+
 
 ## Monolingual data, including IGT and other resources from language documentation projects - initial focus on Tibeto-Burman and Mayan languages
 
