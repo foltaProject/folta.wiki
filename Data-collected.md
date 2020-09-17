@@ -33,7 +33,7 @@ There are 380 languages in the corpus. There is a matrix available [here](http:/
 * total number of tokens: 1.95G
 * total number of sentence fragments: 105.11M
 
-**Source:** [http://opus.nlpl.eu/JW300.php "JW300"]
+**Source:** [http://opus.nlpl.eu/JW300.php](http://opus.nlpl.eu/JW300.php "JW300")
 
 **Paper & Link:**
 
