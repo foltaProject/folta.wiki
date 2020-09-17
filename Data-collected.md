@@ -28,10 +28,10 @@ There are 380 languages in the corpus. There is a matrix available [here](http:/
 
 **Quantity:**
 
-380 languages, 46,219 bitexts
-total number of files: 1,285,939
-total number of tokens: 1.95G
-total number of sentence fragments: 105.11M
+*380 languages, 46,219 bitexts
+*total number of files: 1,285,939
+*total number of tokens: 1.95G
+*total number of sentence fragments: 105.11M
 
 **Source:**
 
