@@ -16,6 +16,10 @@ For each new data resource added to awakateko, please add an entry below that in
 
 ### JW300 Corpus
 
+Description:
+
+A multilingual corpus of teachings of the Jehovah's Witnesses, available using an open-source api, in the form of bi-texts between pairs of languages.
+
 Languages: 
 
 I need to write a script to generate this really quickly for all of the corpora available. -jk
@@ -36,6 +40,10 @@ Agić, Ž., & Vulić, I. (2019). JW300: A Wide-Coverage Parallel Corpus for Low-
 
 Languages: 
 
+| --- |
+| eng("English") |
+
+
 I need to write a script to generate this really quickly for all of the corpora available. -jk
 
 Quantity:
@@ -50,7 +58,25 @@ Paper & Link:
 
 Christodouloupoulos, C., & Steedman, M. (2015). A massively parallel corpus: The Bible in 100 languages. Language Resources and Evaluation, 49(2), 375–395. https://doi.org/10.1007/s10579-014-9287-y(https://doi.org/10.1007/s10579-014-9287-y)
 
+### TXT Bible Corpus
 
+Description: 
+
+This corpus was provided to us by Dr. Taraka Kasicheyanula, to help fill langauge gaps in the XML corpus.
+
+Languages: 
+
+I need to write a script to generate this really quickly for all of the corpora available. -jk
+
+Quantity:
+
+Again, I still need to calculate this. -jk
+
+Source:
+
+This corpus is courtesy of Christos Christodoulopoulos and Mark Steedman @ christos-c.com/bible(http://christos-c.com/bible/).
+
+Paper & Link:
 ## Monolingual data, including IGT and other resources from language documentation projects - initial focus on Tibeto-Burman and Mayan languages
 
 ***
