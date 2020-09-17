@@ -40,6 +40,7 @@ Agić, Ž., & Vulić, I. (2019). JW300: A Wide-Coverage Parallel Corpus for Low-
 
 Languages: 
 
+| iso |
 | --- |
 | eng("English") |
 
