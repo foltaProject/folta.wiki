@@ -20,7 +20,7 @@ For each new data resource added to awakateko, please add an entry below that in
 
 A multilingual corpus of teachings of the Jehovah's Witnesses, available using an open-source api, in the form of bi-texts between pairs of languages. Since there are different amounts of text in each language, the api creates a custom txt document for each query, based on the two languages requested, and the texts the languages share in common.
 
-This corpus is available on Awakateko through the opus api on the FOLTA virtual environment.
+This corpus is available on Awakateko through the opus api on the FOLTA virtual environment. For directions on accessing individual queries, see here.
 
 **Languages:**
 
