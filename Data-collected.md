@@ -22,19 +22,19 @@ A multilingual corpus of teachings of the Jehovah's Witnesses, available using a
 
 This corpus is available on Awakateko through the opus api on the FOLTA virtual environment.
 
-_Languages:_ 
+**Languages: 
 
 I need to write a script to generate this really quickly for all of the corpora available. -jk
 
-_Quantity:_
+**Quantity:
 
 Again, I still need to calculate this. -jk
 
-_Source:_
+**Source:
 
 A description of the corpus can be found here(http://opus.nlpl.eu/JW300.php).
 
-_Paper & Link:_
+**Paper & Link:
 
 Agić, Ž., & Vulić, I. (2019). JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages. Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, 3204–3210. https://www.aclweb.org/anthology/P19-1310(https://www.aclweb.org/anthology/P19-1310)
 
