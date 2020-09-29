@@ -90,7 +90,7 @@ Unknown
 
 ## Monolingual data, including IGT and other resources from language documentation projects - initial focus on Tibeto-Burman and Mayan languages
 
-###Annotated Corpora of Classical Tibetan (ACTib)
+##Annotated Corpora of Classical Tibetan (ACTib)
 
 **Description:**
 
@@ -113,9 +113,10 @@ https://zenodo.org/record/3951503#.X20_u4tOlEZ
 
 Meelen, Marieke, & Roux, Élie. (2020). The Annotated Corpus of Classical Tibetan (ACTib) - Version 2.0 (Segmented & POS-tagged) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.3951503
 
-###SAOS Corpus of Classical Tibetan
+##SAOS Corpus of Classical Tibetan
 
 **Description:**
+
 This corpus is tibetan data with pos tags and morphological / case information. It was the manually training data used to create the tags for the acTiB corpus. In this zip file are two copies of the data: one seemingly plain data folder and one folder for MacOS compatible data. Within the data folder, there are 4 texts, each with two versions. The versions differ in the amount of tags used, as the txt files with "lex" in their name use extremely specific tags.
  
 
