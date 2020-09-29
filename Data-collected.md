@@ -113,6 +113,34 @@ https://zenodo.org/record/3951503#.X20_u4tOlEZ
 
 Meelen, Marieke, & Roux, Élie. (2020). The Annotated Corpus of Classical Tibetan (ACTib) - Version 2.0 (Segmented & POS-tagged) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.3951503
 
+###SAOS Corpus of Classical Tibetan
+
+**Description:**
+This corpus is tibetan data with pos tags and morphological / case information. It was the manually training data used to create the tags for the acTiB corpus. In this zip file are two copies of the data: one seemingly plain data folder and one folder for MacOS compatible data. Within the data folder, there are 4 texts, each with two versions. The versions differ in the amount of tags used, as the txt files with "lex" in their name use extremely specific tags.
+ 
+
+**Languages:**
+
+Classical Tibetan with roman alphabet tags
+
+**Quantity:**
+
+Number of files = 8
+Number of texts = 4
+Number of sentences = not sure
+
+**Source:**
+
+Hill, Nathan W., & Garrett, Edward. (2017). A part-of-speech (POS) tagged corpus of Classical Tibetan [Data set]. Zenodo. http://doi.org/10.5281/zenodo.574878
+
+**Paper and Link:**
+
+I couldn't find a paper directly describing this dataset, so I have linked the author's paper most closely related to the data. 
+
+Hill, Nathan & Meelen, Marieke. (2017). Segmenting and POS tagging Classical Tibetan using a Memory-Based Tagger. Himalayan Linguistics. 16. 10.5070/H916234501. 
+
+https://www.researchgate.net/publication/322631224_Segmenting_and_POS_tagging_Classical_Tibetan_using_a_Memory-Based_Tagger
+
 
 ***
 
