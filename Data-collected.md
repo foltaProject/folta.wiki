@@ -74,7 +74,7 @@ This corpus can be accessed on Awakateko, in the form of .txt files in the /corp
 
 **Languages:** 
 
-|Langs |    |    |    |    |   |   |   |   |   |   |   |   |   |
+|   |    |    |    |    |   |   |   |   |   |   |   |   |   |
 |----|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |aai|aak|aau|aaz|abt|abx|aby|aca|acc|acd|ace|acf|ach|acn|
 |acr|acu|ade|adh|adi|adj|adl|ady|adz|aeb|aeu|aey|afr|agd|
@@ -179,7 +179,9 @@ This corpus can be accessed on Awakateko, in the form of .txt files in the /corp
 
 **Quantity:**
 
-Again, I still need to calculate this. -jk
+Bibles Total: 1820
+
+Languages represented: 1396
 
 **Source:**
 
