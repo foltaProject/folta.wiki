@@ -185,7 +185,7 @@ Bibles Total: 1820
 
 Languages represented: 1396
 
-**Paper & Link:**
+**Source Paper & Link:**
 
 Mayer, T., & Cysouw, M. (2014). Creating a Massively Parallel Bible Corpus. Proceedings of the International Conference on Language Resources and Evaluation (LREC), 3158–3163. [http://www.lrec-conf.org/proceedings/lrec2014/pdf/220_Paper.pdf](http://www.lrec-conf.org/proceedings/lrec2014/pdf/220_Paper.pdf)
 
