@@ -74,7 +74,7 @@ This corpus can be accessed on Awakateko, in the form of .txt files in the /corp
 
 **Languages:** 
 
-Specific details about each bible in the corpus can be found [here]("https://github.com/foltaProject/folta/blob/master/data/txt_bible_corpora_info.txt")
+Specific details about each bible in the corpus can be found [here](https://github.com/foltaProject/folta/blob/master/data/txt_bible_corpora_info.txt)
 
 |   |    |    |    |    |   |   |   |   |   |   |   |   |   |
 |----|---|---|---|---|---|---|---|---|---|---|---|---|---|
