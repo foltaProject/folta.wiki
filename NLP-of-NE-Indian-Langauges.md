@@ -23,12 +23,36 @@ This page tries to assemble all the research on Natural Language Processing (NLP
 
 ## Electronic Dictionaries
 
+### Online Resources
+
+### Scientific Papers
+
 ## Machine Translation
+
+### Online Resources
+
+### Scientific Papers
 
 ## POS Tagging
 
+### Online Resources
+
+### Scientific Papers
+
 ## Wordnet
+
+### Online Resources
+
+### Scientific Papers
 
 ## Word Sense Disambiguation
 
+### Online Resources
+
+### Scientific Papers
+
 ## Morphological analysis and segmentation
+
+### Online Resources
+
+### Scientific Papers
