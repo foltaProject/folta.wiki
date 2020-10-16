@@ -1,0 +1,32 @@
+This page tries to assemble all the research on Natural Language Processing (NLP) for the languages of North-East India, with a particular emphasis on Tibeto-Burman Languages.
+
+**Last Update:** 16/Oct/2020
+
+# Table of Contents
+1. [Electronic Dictionaries](#electronic-dictionaries)
+2. [Machine Translation](#machine-translation)
+3. [POS Tagging](#pos-tagging)
+4. [WordNet](#wordnet)
+5. [Word Sense Disambiguation](#word-sense-disambiguation)
+6. [Automatic Lexical extraction](#automatic-lexical-extraction)
+7. [Morphologcal analysis and segmentation](#morphologcal-analysis-and-segmentation)
+8. [Corpus and digital resources](#corpus-and-digital-resources)
+9. [Speech Recognition](#speech-recognition)
+10. [Parsing](#parsing)
+11. [OCR](#ocr)
+12. [Spell checking](#spell-checking)
+13. [Language ID](#language-id)
+14. [Code-Switching and Multilingual NLP](#code-switching-and-multilingual-nlp)
+15. [Tools, documentation and education](#tools-documentation-and-education)
+16. [Computational Linguistic Analyze and Surveys](#computational-linguistic-analyze-and-surveys)
+17. [Contact](#contact)
+
+## Electronic Dictionaries
+
+## Machine Translation
+
+## POS Tagging
+
+## Wordnet
+
+## Word Sense Disambiguation
