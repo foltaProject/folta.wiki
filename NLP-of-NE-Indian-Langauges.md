@@ -30,3 +30,5 @@ This page tries to assemble all the research on Natural Language Processing (NLP
 ## Wordnet
 
 ## Word Sense Disambiguation
+
+## Morphological analysis and segmentation
