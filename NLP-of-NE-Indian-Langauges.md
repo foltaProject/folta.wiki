@@ -25,6 +25,8 @@ This page tries to assemble all the research on Natural Language Processing (NLP
 
 ### Online Resources
 
+[English-Assamese-Bodo Trilingual E-dictionary](https://bharatavani.in/dictionaries-list/english-assamese-boro-dictionary-iit-g/)
+
 ### Scientific Papers
 
 ## Machine Translation
