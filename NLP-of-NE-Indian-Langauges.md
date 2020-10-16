@@ -9,7 +9,7 @@ This page tries to assemble all the research on Natural Language Processing (NLP
 4. [WordNet](#wordnet)
 5. [Word Sense Disambiguation](#word-sense-disambiguation)
 6. [Automatic Lexical extraction](#automatic-lexical-extraction)
-7. [Morphologcal analysis and segmentation](#morphologcal-analysis-and-segmentation)
+7. [Morphological analysis and segmentation](#morphological-analysis-and-segmentation)
 8. [Corpus and digital resources](#corpus-and-digital-resources)
 9. [Speech Recognition](#speech-recognition)
 10. [Parsing](#parsing)
