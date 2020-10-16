@@ -11,6 +11,7 @@ Use this space for collecting papers related to the project. As you find papers,
 | Mikolov, 2013a | [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/pdf/1301.3781.pdf) | Introduction of Word2Vec, a pair of early (and still relevant) word embedding algorithms |
 | Mikolov, 2013b | [Exploiting Similarities among Languages for Machine Translation](https://arxiv.org/pdf/1309.4168.pdf) | Introduction of translation matrices, allowing for crosslingual transfer from one language to another |
 | Arora, 2020 | [iNLTK: Natural Language Toolkit for Indic Languages](https://arxiv.org/pdf/2009.12534.pdf) | Introduces iNLTK, a toolkit with pre-trained models for 13 major languages of India | 
+| Islam et al. 2017 | [A Study on Various Applications of NLP Developed for North-East Languages](http://www.enggjournals.com/ijcse/doc/IJCSE17-09-06-016.pdf) | Gives an overview of previous work done in NE India on Electronic Dictionaries, POS Tagging, Machine Translation, WordNet, and Word Sense Disambiguation | 
 
 
 ### References
