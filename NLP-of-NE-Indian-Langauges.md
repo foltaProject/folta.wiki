@@ -28,6 +28,9 @@ This page tries to assemble all the research on Natural Language Processing (NLP
 [English-Assamese-Bodo Trilingual E-dictionary](https://bharatavani.in/dictionaries-list/english-assamese-boro-dictionary-iit-g/)
 The RCILTS-II (Assamese and Bodo) team compiled an English-Assamese-Bodo Trilingual Dictionary keeping in mind the usability of the lexicons of the Assamese and Bodo languages in machine translation and other computational work. Every entry is provided with a set of four fields viz. “English” (Source Language), “Grammatical Category”, “Assamese Meaning” (1st Target Language) and “Bodo Meaning” (2nd Target Language).
 
+[Multilingual Online Dictionary (English to NE languages)](http://xobdo.org/)
+"XOBDO.ORG is a living 'descriptive dictionary'. Volunteers like you are continuously discussing and attempting to describe and document the words, their meanings and spellings as they are used and understood by people at present time. You can also participate in these discussions and be part of this endevour."
+
 ### Scientific Papers
 
 ## Machine Translation
