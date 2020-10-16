@@ -10,6 +10,7 @@ Use this space for collecting papers related to the project. As you find papers,
 | Kelly et al. 2019 | [Sigmorphon 2019 Task 2 system description paper: Morphological analysis in context for many languages, with supervision from only a few](https://www.aclweb.org/anthology/W19-4211.pdf) | System description submission for our system for Sigmorphon Shared Task 2 2019 |
 | Mikolov, 2013a | [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/pdf/1301.3781.pdf) | Introduction of Word2Vec, a pair of early (and still relevant) word embedding algorithms |
 | Mikolov, 2013b | [Exploiting Similarities among Languages for Machine Translation](https://arxiv.org/pdf/1309.4168.pdf) | Introduction of translation matrices, allowing for crosslingual transfer from one language to another |
+| Arora, 2020 | [iNLTK: Natural Language Toolkit for Indic Languages](https://arxiv.org/pdf/2009.12534.pdf) | Introduces iNLTK, a toolkit with pre-trained models for 13 major languages of India | 
 
 
 ### References
