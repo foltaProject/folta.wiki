@@ -25,3 +25,5 @@ Use this space for collecting papers related to the project. As you find papers,
 
 | PaperRef | Title and Link | Notes: | 
 |----------|----------------|--------|
+| Wu & Drezde, 2020 | [Are All Languages Created Equal in Multilingual BERT?](https://arxiv.org/pdf/2005.09093.pdf) | Compares performance of mBERT on high and low resource languages | 
+| Devlin et al., 2018 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf?source=post_elevate_sequence_page---------------------------) | Introduces BERT as a state-of-the-art language model |
