@@ -20,3 +20,8 @@ Use this space for collecting papers related to the project. As you find papers,
 |----------|----------------|-------------------------|
 | Agić & Vulić, 2019 | [JW300: A Wide-Coverage Parallel Corpus for Low-Resource Languages](https://www.aclweb.org/anthology/P19-1310.pdf) | paper introducing the JW300 corpus|
 | Sylak-Glassman, 2016 | [The Composition and Use of the Universal Morphological Feature Schema (UniMorph Schema)](https://pdfs.semanticscholar.org/9d84/8d5c278b8765767814a7e4b3021abd64704d.pdf) | The Unimorph Schema and Description |
+
+### Reading Group Ideas
+
+| PaperRef | Title and Link | Notes: | 
+|----------|----------------|--------|
