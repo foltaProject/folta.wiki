@@ -31,6 +31,11 @@ This page tries to assemble all the research on Natural Language Processing (NLP
 [Multilingual Online Dictionary (English to NE languages)](http://xobdo.org/)
 "XOBDO.ORG is a living 'descriptive dictionary'. Volunteers like you are continuously discussing and attempting to describe and document the words, their meanings and spellings as they are used and understood by people at present time. You can also participate in these discussions and be part of this endevour."
 
+[Bilingual Dictionary of Words & Phrases (English-Bengali)](https://www.bengali-dictionary.com/)
+"This is a bilingual [English to Bengali (Bangla) and Bengali to English] dictionary of words and phrases with audio pronunciations and illustrations."
+
+
+
 ### Scientific Papers
 
 S. Islam and B. S. Purkayastha, “Multilingual Bengali Electronic Dictionary Using Sequential Search Technique”, International Journal of Innovative Research in Science, Engineering and Technology, Vol. 5, No. 3, pp.3307-3314, 2016.
@@ -40,6 +45,9 @@ S. Islam and B. S. Purkayastha, “Assamese to Bengali Bilingual E-Dictionary Us
 S. Islam and B. S. Purkayastha, “Development of Multilingual Assamese Electronic Dictionary”, International Journal of Computer Science and Information Technologies, Vol. 6, No. 6, pp. 5446-5452 , 2015.
 
 Saiful Islam, “An English to Assamese, Bengali and Hindi Multilingual E-Dictionary”, International Journal of Current Engineering and Scientific Research, Vol.3, No. 9, 2016.
+
+S. Kar and A. Chakrabarty, “Expansion of the First Hindi-Nepali Word-Net based Bilingual Dictionary and the advancement of the
+Human-Machine Interface”, Special Issue of International Journal of Computer Applications, 2011.
 
 S. P. Meitei, S. Ningombam, H.M. Devi, and B.S. Purkayastha, “A Manipuri-English Bilingual Electronic Dictionary: Design and Implementation”, International Journal of Engineering and Innovative Technology, Vol.2, No.1, 2012.
 
@@ -62,6 +70,9 @@ Yumnam Bablu Singh, “Corpus and wordnet based Multilingual Manipuri Dictionary
 ## Wordnet
 
 ### Online Resources
+
+[Hindi Wordnet](http://www.cfilt.iitb.ac.in/wordnet/webhwn/)
+"The Hindi WordNet is a system for bringing together different lexical and semantic relations between the Hindi words. It organizes the lexical information in terms of word meanings and can be termed as a lexicon based on psycholinguistic principles. The design of the Hindi WordNet is inspired by the famous English WordNet."
 
 ### Scientific Papers
 
