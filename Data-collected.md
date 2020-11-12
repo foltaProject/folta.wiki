@@ -289,7 +289,9 @@ Inuktitut and English
 **Quantity:**
 
 Files: 9
+
 8,068,977 Inuktitut words
+
 17,330,271 English words
 
 **Source:**
