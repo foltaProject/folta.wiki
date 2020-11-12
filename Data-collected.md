@@ -239,6 +239,36 @@ Mager, M., Carrillo, D., & Meza, I. (2018). Probabilistic Finite-State morpholog
 
 https://www.researchgate.net/publication/325363441_Probabilistic_Finite-State_morphological_segmenter_for_Wixarika_huichol_language
 
+###Shipibo-konibo and Spanish Parallel Corpus
+
+**Description:**
+
+The Shipibo-konibo language (approx. 26,000 speakers) belongs to the Panoan language family and is spoken in the Amazon region of Peru and Brazil. This parallel corpus between Spanish and Shipibo-konibo language was constructed using educational and religious documents.
+
+**Languages:**
+
+Shipibo-konibo and Spanish
+
+**Quantity:**
+
+3 Files:
+BibliaShiSpa_1.txt contains 9804 aligned versicles from the bible (SHI and SPA)
+row structure: {book,chapter,versicle,SHI,SPA}
+BibliaShiSpa_2.txt contains 13587 aligned sentences from the bible (SHI and SPA)
+row structure: {book,chapter,versicle,SHI,SPA}
+traduccionTsanas1.csv contains 1545 aligned sentences from a kindergarten book
+row structure: bookName,sentenceNumber,SHI,SPA
+
+**Source:**
+
+http://chana.inf.pucp.edu.pe/resources/
+
+**Paper and Link:**
+
+Galarreta, Ana-Paula & Melgar, Andrés & Oncevay Marcos, Félix. (2017). Corpus Creation and Initial SMT Experiments between Spanish and Shipibo-konibo. 238-244. 10.26615/978-954-452-049-6_033. 
+
+https://www.acl-bg.org/proceedings/2017/RANLP%202017/pdf/RANLP033.pdf
+
 ## Monolingual data, including IGT and other resources from language documentation projects - initial focus on Tibeto-Burman and Mayan languages
 
 ### Annotated Corpora of Classical Tibetan (ACTib)
