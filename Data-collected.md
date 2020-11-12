@@ -272,6 +272,10 @@ Galarreta, Ana-Paula & Melgar, Andrés & Oncevay Marcos, Félix. (2017). Corpus 
 
 https://www.acl-bg.org/proceedings/2017/RANLP%202017/pdf/RANLP033.pdf
 
+**Link to API's**
+
+http://chana.inf.pucp.edu.pe/index.php/en/api-2/
+
 ## Monolingual data, including IGT and other resources from language documentation projects - initial focus on Tibeto-Burman and Mayan languages
 
 ### Annotated Corpora of Classical Tibetan (ACTib)
