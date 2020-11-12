@@ -215,6 +215,29 @@ Thu, Y. K., Pa, W. P., Utiyama, M., Finch, A., & Sumita, E. (2016, May). Introdu
 
 https://www.aclweb.org/anthology/L16-1249.pdf#:~:text=Overview%20of%20the%20Asian%20Language%20Treebank%20%28ALT%29%20ASTREC%2C,languages%20by%20the%20end%20of%20this%20time%20span.
 
+### Wixarika-Spanish Parallel Corpus
+
+**Description:**
+
+The Wixarika-Spanish Parallel Corpus is composed of 8,967 different phrases from the Wixarika to the Spanish language. Wixarika (also known as Huichol) is a polysynthetic indigenous language spoken in Mexico by roughly 50,000 native speakers. The corpus consists of a parallel collection of sentences that originated from Hans Christian Andersen’s and brother Grimm's classic fairy tales. This work was done by Dionio Carrillo Gonzáles (dionico94@gmail.com) in 2016. This file is licensed by Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+
+**Languages:**
+
+Wixarika and Spanish
+
+**Quantity:**
+
+8 Files: 11,562 total phrases: 56,0337 total tokens
+
+**Source:**
+
+https://github.com/pywirrarika/wixarikacorpora
+
+**Paper and Link:**
+
+Mager, M., Carrillo, D., & Meza, I. (2018). Probabilistic Finite-State morphological segmenter for Wixarika (huichol) language. Journal of Intelligent & Fuzzy Systems, 34(5), 3081-3087.
+
+https://www.researchgate.net/publication/325363441_Probabilistic_Finite-State_morphological_segmenter_for_Wixarika_huichol_language
 
 ## Monolingual data, including IGT and other resources from language documentation projects - initial focus on Tibeto-Burman and Mayan languages
 
