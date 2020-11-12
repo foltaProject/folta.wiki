@@ -276,6 +276,32 @@ https://www.acl-bg.org/proceedings/2017/RANLP%202017/pdf/RANLP033.pdf
 
 http://chana.inf.pucp.edu.pe/index.php/en/api-2/
 
+### Nunavut Hansard Inuktitut-English Parallel Corpus 3.0.1
+
+**Description:**
+
+The Inuktitut language, a member of the Inuit-Yupik-Unangan language family, is spoken across Arctic Canada and noted for its morphological complexity. This corpus is collected from the Nunavut Hansard between 1999 and 2017, representing 16 sessions over 4 assemblies, and 687 days of debates in the Legislative Assembly of Nunavut. This corpus was processed in 2019 by Eric Joanis (Eric.Joanis@cnrc-nrc.gc.ca), with the assistance of Rebecca Knowles, Roland Kuhn, Samuel Larkin, Patrick Littell, Chi-kiu Lo and Darlene Stewart, National Research Council Canada, and Jeffrey Micher, US Army Research Laboratory.
+
+**Languages:**
+
+Inuktitut and English
+
+**Quantity:**
+
+Files: 9
+8,068,977 Inuktitut words
+17,330,271 English words
+
+**Source:**
+
+https://nrc-digital-repository.canada.ca/eng/view/object/?id=c7e34fa7-7629-43c2-bd6d-19b32bf64f60
+
+**Paper and Link:**
+
+Eric Joanis, Rebecca Knowles, Roland Kuhn, Samuel Larkin, Patrick Littell, Chi-kiu Lo, Darlene Stewart and Jeffrey Micher. The Nunavut Hansard Inuktitut-English Parallel Corpus 3.0 with Preliminary Machine Translation Results. Submitted to LREC 2020
+
+https://www.aclweb.org/anthology/2020.lrec-1.312.pdf
+
 ## Monolingual data, including IGT and other resources from language documentation projects - initial focus on Tibeto-Burman and Mayan languages
 
 ### Annotated Corpora of Classical Tibetan (ACTib)
